@@ -28,6 +28,13 @@ allprojects {
         parallel = true
         ignoreFailures = false
     }
+    configurations.matching { it.name == "detekt" }.configureEach {
+        resolutionStrategy.eachDependency {
+            if (requested.group == "org.jetbrains.kotlin") {
+                useVersion("2.4.10")
+            }
+        }
+    }
 }
 
 dependencies {
