@@ -40,3 +40,4 @@ out/
 ### Kotlin ###
 .kotlin
 /target/
+.DS_Store
